@@ -1,0 +1,167 @@
+[
+  {
+    "inputs": {
+      "rfq_id": "RFQ-005",
+      "email_subject": "Plant utility pump RFQ",
+      "email_body": "New plant utility pump. The selected design flow is 32 m³/h. Our procurement note also lists 48 m³/h for that same design point. Required total head is 26 m, pumping water at 21 °C."
+    },
+    "expected_outputs": {
+      "outcome": "needs_clarification",
+      "field_statuses": {
+        "flow_rate": "conflicting",
+        "total_dynamic_head": "present",
+        "pumped_fluid": "present",
+        "fluid_temperature": "present"
+      },
+      "clarification_questions": [
+        {
+          "field": "flow_rate",
+          "question": "Which flow is correct for the design point, 32 or 48 m³/h?"
+        }
+      ]
+    }
+  },
+  {
+    "inputs": {
+      "rfq_id": "RFQ-006",
+      "email_subject": "New wash skid",
+      "email_body": "Please price a centrifugal pump for our new wash skid. At the design point we need 14 cubic metres per hour with 19 metres of total head. The pumped liquid is process water at 42 degrees Celsius."
+    },
+    "expected_outputs": {
+      "outcome": "passes_demo_check",
+      "field_statuses": {
+        "flow_rate": "present",
+        "total_dynamic_head": "present",
+        "pumped_fluid": "present",
+        "fluid_temperature": "present"
+      },
+      "clarification_questions": []
+    }
+  },
+  {
+    "inputs": {
+      "rfq_id": "RFQ-011",
+      "email_subject": "New transfer skid",
+      "email_body": "Please quote a centrifugal pump for the new transfer skid. Rated flow is 120 L/min at 22 m total dynamic head. The liquid is clean water."
+    },
+    "expected_outputs": {
+      "outcome": "needs_clarification",
+      "field_statuses": {
+        "flow_rate": "present",
+        "total_dynamic_head": "present",
+        "pumped_fluid": "present",
+        "fluid_temperature": "missing"
+      },
+      "clarification_questions": [
+        {
+          "field": "fluid_temperature",
+          "question": "What is the operating temperature of the clean water, including its unit?"
+        }
+      ]
+    }
+  },
+  {
+    "inputs": {
+      "rfq_id": "RFQ-012",
+      "email_subject": "Pump for a new circuit",
+      "email_body": "For a new circuit, target flow is 21 m³/h and required total dynamic head is 31 m. The fluid temperature at normal operation is 85; the unit field on our sheet is blank."
+    },
+    "expected_outputs": {
+      "outcome": "needs_clarification",
+      "field_statuses": {
+        "flow_rate": "present",
+        "total_dynamic_head": "present",
+        "pumped_fluid": "missing",
+        "fluid_temperature": "ambiguous"
+      },
+      "clarification_questions": [
+        {
+          "field": "pumped_fluid",
+          "question": "Which liquid will the pump handle?"
+        },
+        {
+          "field": "fluid_temperature",
+          "question": "Is the stated operating fluid temperature of 85 in °C or °F?"
+        }
+      ]
+    }
+  },
+  {
+    "inputs": {
+      "rfq_id": "RFQ-017",
+      "email_subject": "New collection tank discharge",
+      "email_body": "Quote a centrifugal pump for our new collection tank. Rated flow: 30 m³/h. Rated total dynamic head: 24 m. The tank holds clean water at 19 °C during operation. The outdoor design temperature is −5 °C."
+    },
+    "expected_outputs": {
+      "outcome": "passes_demo_check",
+      "field_statuses": {
+        "flow_rate": "present",
+        "total_dynamic_head": "present",
+        "pumped_fluid": "present",
+        "fluid_temperature": "present"
+      },
+      "clarification_questions": []
+    }
+  },
+  {
+    "inputs": {
+      "rfq_id": "RFQ-018",
+      "email_subject": "Tank transfer enquiry",
+      "email_body": "We need a centrifugal pump for treated water at 30 °C. Required flow is 17 m³/h. The discharge gauge reads 3 bar and we did not specify the total dynamic head for the required duty."
+    },
+    "expected_outputs": {
+      "outcome": "needs_clarification",
+      "field_statuses": {
+        "flow_rate": "present",
+        "total_dynamic_head": "missing",
+        "pumped_fluid": "present",
+        "fluid_temperature": "present"
+      },
+      "clarification_questions": [
+        {
+          "field": "total_dynamic_head",
+          "question": "What total dynamic head is required at 17 m³/h?"
+        }
+      ]
+    }
+  },
+  {
+    "inputs": {
+      "rfq_id": "RFQ-023",
+      "email_subject": "Cooling skid quotation",
+      "email_body": "We require a centrifugal pump for a new cooling skid. Normal design duty is 20 m³/h at 22 m total dynamic head. The pumped fluid is clean water at 25 °C. For comparison, a distinct peak duty is 27 m³/h at 28 m head."
+    },
+    "expected_outputs": {
+      "outcome": "passes_demo_check",
+      "field_statuses": {
+        "flow_rate": "present",
+        "total_dynamic_head": "present",
+        "pumped_fluid": "present",
+        "fluid_temperature": "present"
+      },
+      "clarification_questions": []
+    }
+  },
+  {
+    "inputs": {
+      "rfq_id": "RFQ-024",
+      "email_subject": "New brine circuit duty",
+      "email_body": "Quote a centrifugal pump for a new brine circuit. Rated duty is 11 m³/h at 24 m total dynamic head. Fluid is a sodium chloride brine. One note gives the operating fluid temperature as 12 °C and the other says 32 °C for that same duty."
+    },
+    "expected_outputs": {
+      "outcome": "needs_clarification",
+      "field_statuses": {
+        "flow_rate": "present",
+        "total_dynamic_head": "present",
+        "pumped_fluid": "present",
+        "fluid_temperature": "conflicting"
+      },
+      "clarification_questions": [
+        {
+          "field": "fluid_temperature",
+          "question": "What is the correct operating fluid temperature for this duty, 12 °C or 32 °C?"
+        }
+      ]
+    }
+  }
+]

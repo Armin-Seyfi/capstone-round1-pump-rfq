@@ -1,0 +1,2 @@
+# No Python packages are required for this Round 1 submission.
+# The workflow runs in n8n, and the dashboard opens in Tableau.
