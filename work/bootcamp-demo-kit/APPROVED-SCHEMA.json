@@ -1,0 +1,434 @@
+{
+  "schema_id": "capstone_cooling_water_pump_new_installation",
+  "version": "demo-1",
+  "approval_basis": "Synthetic reference assumed to have been approved by the Capstone expert for the demo",
+  "product_type": "Centrifugal machinery cooling-water pump, similar to API OH1",
+  "purchasing_scenario": "New installation",
+  "procurement_stage": "Customer RFQ",
+  "source_reference": "Case_003 / 1.pdf, page 1. Inquiry list 263091-RQ.xlsx, item 1.",
+  "attributes": [
+    {
+      "id": "pump_type",
+      "label": "Pump type",
+      "group": "Item",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 38 and inquiry list item 1"
+    },
+    {
+      "id": "pump_service",
+      "label": "Pump service",
+      "group": "Item",
+      "required": true,
+      "aliases": [],
+      "source_location": "designation and row 21"
+    },
+    {
+      "id": "quantity_and_arrangement",
+      "label": "Quantity and arrangement",
+      "group": "Item",
+      "required": true,
+      "aliases": [],
+      "source_location": "quantity header and inquiry list item 1"
+    },
+    {
+      "id": "rated_flow",
+      "label": "Rated flow",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [
+        "Rated capacity"
+      ],
+      "source_location": "row 1"
+    },
+    {
+      "id": "normal_flow",
+      "label": "Normal flow",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 2"
+    },
+    {
+      "id": "maximum_suction_pressure",
+      "label": "Maximum suction pressure",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 6"
+    },
+    {
+      "id": "npsh_available",
+      "label": "NPSH available",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 7, available column"
+    },
+    {
+      "id": "required_npsh_margin",
+      "label": "Required NPSH margin",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [],
+      "source_location": "remark 15"
+    },
+    {
+      "id": "design_pressure_margin_above_shut_off_pressure",
+      "label": "Design pressure margin above shut-off pressure",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 10 and remark 7, explicit margin requirement"
+    },
+    {
+      "id": "pump_speed",
+      "label": "Pump speed",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 11"
+    },
+    {
+      "id": "pump_and_motor_sound_pressure_level",
+      "label": "Pump and motor sound pressure level",
+      "group": "Hydraulic duty",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 16"
+    },
+    {
+      "id": "pumped_liquid",
+      "label": "Pumped liquid",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 21"
+    },
+    {
+      "id": "duty_liquid_temperature",
+      "label": "Duty liquid temperature",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 22, duty column"
+    },
+    {
+      "id": "maximum_liquid_temperature",
+      "label": "Maximum liquid temperature",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 22, maximum column"
+    },
+    {
+      "id": "specific_gravity_at_duty_and_maximum_temperature",
+      "label": "Specific gravity at duty and maximum temperature",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 23"
+    },
+    {
+      "id": "dynamic_viscosity_at_duty_and_maximum_temperature",
+      "label": "Dynamic viscosity at duty and maximum temperature",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 24"
+    },
+    {
+      "id": "suspended_solids_concentration",
+      "label": "Suspended solids concentration",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 26"
+    },
+    {
+      "id": "ph_range",
+      "label": "pH range",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 26"
+    },
+    {
+      "id": "maximum_particle_size_description",
+      "label": "Maximum particle size description",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 27"
+    },
+    {
+      "id": "erosion_and_solids_description",
+      "label": "Erosion and solids description",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 28 and remark 5"
+    },
+    {
+      "id": "maximum_chloride_content",
+      "label": "Maximum chloride content",
+      "group": "Liquid",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 29"
+    },
+    {
+      "id": "pump_house_ambient_temperature_range",
+      "label": "Pump-house ambient temperature range",
+      "group": "Installation",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 30"
+    },
+    {
+      "id": "site_elevation_range",
+      "label": "Site elevation range",
+      "group": "Installation",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 31"
+    },
+    {
+      "id": "installation_location",
+      "label": "Installation location",
+      "group": "Installation",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 32"
+    },
+    {
+      "id": "operating_mode",
+      "label": "Operating mode",
+      "group": "Installation",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 33"
+    },
+    {
+      "id": "suction_and_discharge_orientation",
+      "label": "Suction and discharge orientation",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 20 and remark 4"
+    },
+    {
+      "id": "flange_standard",
+      "label": "Flange standard",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 34, selected standard as printed with apparent initial-letter omission"
+    },
+    {
+      "id": "suction_and_discharge_flange_ratings",
+      "label": "Suction and discharge flange ratings",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 36"
+    },
+    {
+      "id": "coupling_type",
+      "label": "Coupling type",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 42"
+    },
+    {
+      "id": "shaft_seal_type",
+      "label": "Shaft seal type",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 43"
+    },
+    {
+      "id": "casing_material_family",
+      "label": "Casing material family",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 45 and remark 16"
+    },
+    {
+      "id": "impeller_material",
+      "label": "Impeller material",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 46"
+    },
+    {
+      "id": "shaft_sleeve_material",
+      "label": "Shaft sleeve material",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 50"
+    },
+    {
+      "id": "gasket_material",
+      "label": "Gasket material",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 51"
+    },
+    {
+      "id": "package_scope",
+      "label": "Package scope",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "rows 37 and 54–61, selected items"
+    },
+    {
+      "id": "package_assembly_location",
+      "label": "Package assembly location",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 64"
+    },
+    {
+      "id": "corrosion_protection",
+      "label": "Corrosion protection",
+      "group": "Construction",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 67"
+    },
+    {
+      "id": "motor_supply_responsibility",
+      "label": "Motor supply responsibility",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 69"
+    },
+    {
+      "id": "motor_speed",
+      "label": "Motor speed",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 71"
+    },
+    {
+      "id": "motor_power_supply",
+      "label": "Motor power supply",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 73"
+    },
+    {
+      "id": "motor_protection_and_insulation",
+      "label": "Motor protection and insulation",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 74"
+    },
+    {
+      "id": "motor_bearings_and_duty_cycle",
+      "label": "Motor bearings and duty cycle",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 75"
+    },
+    {
+      "id": "motor_terminal_box_orientation",
+      "label": "Motor terminal box orientation",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 76"
+    },
+    {
+      "id": "lv_motor_cooling_mode",
+      "label": "LV motor cooling mode",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "remark 13"
+    },
+    {
+      "id": "motor_starting_rule",
+      "label": "Motor starting rule",
+      "group": "Motor",
+      "required": true,
+      "aliases": [],
+      "source_location": "remark 14"
+    },
+    {
+      "id": "material_certificate",
+      "label": "Material certificate",
+      "group": "Inspection",
+      "required": true,
+      "aliases": [],
+      "source_location": "row 78"
+    },
+    {
+      "id": "quality_assurance_and_acceptance_test_basis",
+      "label": "Quality assurance and acceptance test basis",
+      "group": "Inspection",
+      "required": true,
+      "aliases": [],
+      "source_location": "rows 79 and 81"
+    },
+    {
+      "id": "tests_and_documentation",
+      "label": "Tests and documentation",
+      "group": "Inspection",
+      "required": true,
+      "aliases": [],
+      "source_location": "rows 83–87 and remark 8"
+    }
+  ],
+  "excluded_source_fields": [
+    {
+      "source": "rows 3–4 and remark 1",
+      "text": "Head-duty point / Head-max. point, expressed in barg at the corresponding flange",
+      "reason": "The pressure or head quantity and reference are unresolved. Do not equate this with differential pressure or pump head."
+    },
+    {
+      "source": "row 25",
+      "text": "Vapor pressure/max., expressed in barg",
+      "reason": "The pressure basis is unresolved."
+    },
+    {
+      "source": "conditions-of-use heading and remark 11",
+      "text": "Opened circuit / closed cooling system",
+      "reason": "The form heading and item-specific remark differ."
+    },
+    {
+      "source": "rows 49, 52 and remark 6",
+      "text": "Shaft and baseplate material indications",
+      "reason": "Final requirement is qualified by manufacturer recommendation."
+    },
+    {
+      "source": "rows 70, 77 and remarks 9 and 12",
+      "text": "Motor rating, RTD and space heater details",
+      "reason": "Motor rating is bidder-owned. RTD and space heater details refer to a separate specification."
+    },
+    {
+      "source": "rows 83–87",
+      "text": "Witness column",
+      "reason": "The assessment records the named tests and vendor certificates. The field inventory does not infer a witness requirement from the form."
+    },
+    {
+      "source": "row 20",
+      "text": "Individual historical pump tags",
+      "reason": "Source item identifiers. The synthetic RFQ has its own identity and retains the actual orientation requirement."
+    }
+  ]
+}
